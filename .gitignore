@@ -1,0 +1,8 @@
+__pycache__/
+config.json
+rotas/
+modelos/digitos/
+modelos/*_cap_*.png
+debug.png
+debug_preview.png
+coord_debug.png
